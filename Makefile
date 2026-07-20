@@ -7,7 +7,7 @@ PROJECT_REPO ?= github.com/crossplane-contrib/$(PROJECT_NAME)
 export TERRAFORM_VERSION ?= 1.5.7
 
 export TERRAFORM_PROVIDER_SOURCE := confluentinc/confluent
-export TERRAFORM_PROVIDER_REPO := https://github.com/confluentinc/terraform-provider-confluent
+export TERRAFORM_PROVIDER_REPO := https://github.com/bournai-martin/terraform-provider-confluent
 export TERRAFORM_PROVIDER_VERSION := 2.25.0
 export TERRAFORM_PROVIDER_DOWNLOAD_NAME := terraform-provider-confluent
 export TERRAFORM_PROVIDER_DOWNLOAD_URL_PREFIX ?= $(TERRAFORM_PROVIDER_REPO)/releases/download/v$(TERRAFORM_PROVIDER_VERSION)
